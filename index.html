@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💰 Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💰 Expense Tracker</h1>
+  </header>
+
+  <main>
+    <form id="transactionForm">
+      <input type="text" id="title" placeholder="Enter Title" required />
+      <input type="number" id="amount" placeholder="Enter Amount" required />
+
+      <div class="radio-group">
+        <label><input type="radio" name="type" value="income" checked /> Income</label>
+        <label><input type="radio" name="type" value="expense" /> Expense</label>
+      </div>
+
+      <input type="text" id="category" placeholder="Enter Category (optional)" />
+
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <section>
+      <h2>All Transactions</h2>
+      <ul id="transactionList"></ul>
+    </section>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>Total Income: ₹<span id="totalIncome">0</span></p>
+      <p>Total Expense: ₹<span id="totalExpense">0</span></p>
+      <p><strong>Balance: ₹<span id="balance">0</span></strong></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
